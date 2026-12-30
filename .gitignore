@@ -1,0 +1,21 @@
+# Ambiente virtual
+venv/
+.venv/
+
+# Chaves e variáveis secretas
+.env
+.env.*
+!.env.example
+
+# Cache Python
+__pycache__/
+*.pyc
+
+# Cache Streamlit
+.streamlit/secrets.toml
+
+# Configurações do VS Code
+.vscode/
+
+# Arquivos temporários
+*.log
